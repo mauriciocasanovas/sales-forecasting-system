@@ -92,7 +92,7 @@ The model analyzes historical observations and projects future sales for the nex
 
 ##### Dashboard Overview
 
-<img src="images/sales_forecasting_report.png" width="70%">
+<img src="images/sales_forecasting_report.png" width="100%">
 
 </div>
 
